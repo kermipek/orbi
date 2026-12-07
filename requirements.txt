@@ -1,0 +1,21 @@
+# Zorunlu
+PyQt5
+requests
+psutil
+mss
+ddgs
+
+# Windows ses kontrolü
+pycaw; sys_platform == "win32"
+comtypes; sys_platform == "win32"
+
+# İsteğe bağlı
+# screen-brightness-control   # harici monitörlerde /parlaklik
+# pynput                      # Windows dışında genel kısayol (Ctrl+Space)
+
+# Sesli konuşma (isteğe bağlı)
+# sounddevice             # mikrofon ve ses çıkışı (Windows/macOS'ta PortAudio ile gelir)
+# faster-whisper          # çevrimdışı ses tanıma ("Hey Han" için gerekli; ilk kullanımda model iner)
+
+# Geri Dönüşüm Kutusu entegrasyonu (Windows yerleşik Shell API kullanır)
+send2trash; sys_platform != "win32"
